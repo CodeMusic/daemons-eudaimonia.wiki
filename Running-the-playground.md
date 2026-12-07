@@ -3,8 +3,8 @@
 ## What it needs
 
 - **DAEMONS beside it**: `~/Projects/DAEMONS` and `~/Projects/daemons-eudaimonia`, as DAEMONS' `setup.sh` arranges
-  (it links this repository in as `DAEMONS/eudaimonia`). The ROMs are read from DAEMONS' `ROM RELEASE/`, so a release
-  must have been built on this machine.
+  (it links this repository in as `DAEMONS/eudaimonia`). The patches are read from DAEMONS' `ROM RELEASE/`, so a
+  release must have been built on this machine. The game itself is the player's own cart file, chosen in the page.
 - **Python 3.8 or newer**, nothing to install, for the playground itself.
 - **For the COMPANION tab**: daemons-companion beside DAEMONS (linked as `DAEMONS/companion`), `npm install` once in its
   `server/` and its `app/`, and Node 24. Without it the game still plays.
@@ -22,7 +22,6 @@ its carts in this playground's page.
 
 | | |
 |---|---|
-| `./bindEudaimonia.sh --build` | DAEMONS' own `engineGba` build instead of the latest release, to try a change before it is released |
 | `./bindEudaimonia.sh --port 8000` | another port for the playground |
 | `./bindEudaimonia.sh playground` | the playground alone, with any of the options here |
 | `./bindEudaimonia.sh --companion URL` | the COMPANION tab's site from somewhere else -- `http://localhost:8081/` is the Expo dev server's, to work on the companion and see each change at once |
@@ -35,8 +34,8 @@ its carts in this playground's page.
 
 ## Who it answers
 
-**Only this machine, a private network and the tailnet.** Anything else is refused before a byte is read. Keep it that
-way: the ROMs run Nintendo's engine, and the playground exists to show the game to people on your own network.
+**Only this machine, a private network and the tailnet.** Anything else is refused before a byte is read. It sends
+no game (E-46): only a release's patches. The player's own file stays in their browser.
 
 ## The game in play, on the hub
 
@@ -50,6 +49,21 @@ goodbye when the page is left.
   `~/.eudaimonia-site.env` or `~/.redmine.env`.
 - **With no key, nothing is reported.** `--no-inplay` turns it off.
 - **When the hub asks a game to end, it only stops reporting.** The game goes on being played.
+
+## THE WIRE, in the page
+
+In the game, THE WIRE lets a person in a town answer in words of their own, when something outside the cartridge is
+listening. In the playground the page is what listens (E-22), as a script does in mGBA on a Mac. It finds the game's
+memory inside the emulator, keeps the game's handshake, and when the game asks for a line it asks the household's hub,
+whose mind writes the line and whose checker wraps it to the message box. The person then says it.
+
+- **Only with THE WIRE turned on in the game.** With it off the game never asks, and everyone says their written lines.
+- **Never a silence.** If the hub is away, slow, or its line is refused, the person says the line written for them.
+  After a line could not be had, the page stops listening for a minute, so nobody waits on a hub that is not there.
+- **The same hub and the same key as above**, added by the playground's server and never held by the page. With no key
+  there is no host. `--no-wire` turns it off.
+- **Not from away.** A game opened by the playground's public name has no host.
+- **One line at a time.** The hub's mind is one small machine.
 
 ## Its files
 
