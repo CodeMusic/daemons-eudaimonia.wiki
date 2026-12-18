@@ -6,15 +6,16 @@ and **CEREMONIES**.
 - **COMMS** holds HR, FIELDS and D-MAIL, each opening where it always did.
 - **CEREMONIES** holds:
 
-| Item | What it is |
+| Item (each with its symbol, T-891) | What it is |
 |---|---|
-| SYNCUPS | Each Field, every working day |
-| SHOWCASES | What each cycle finished, shown by its daemons ([SHOWCASES](SHOWCASES)) |
-| FEEDBACK LOOPS | Every retro: LevelUp++, Fine-Tuning, both |
-| 1:1s | A report and its manager, every other week (admins only) |
-| PARALLAX | Two Fields side by side, once a month |
-| AD-HOC MEETINGS | Called by someone, about one thing |
-| FRM REFINEMENT | Picking what goes into the next cycle, on [its own page](#frm-refinement) (admins only) |
+| ☀️ SYNCUPS | Each Field, every working day |
+| 🎬 SHOWCASES | What each cycle finished, shown by its daemons ([SHOWCASES](SHOWCASES)) |
+| 🔁 FEEDBACK LOOPS | Every retro: LevelUp++, Fine-Tuning, both |
+| 🤝 1:1s | A report and its manager, every other week (admins only) |
+| 👀 PARALLAX | Two Fields side by side, once a month |
+| 📣 AD-HOC MEETINGS | Called by someone, about one thing |
+| 💡 THINKUP | Before each LATENT cycle: the daemons' own ideas, each an OFFERING, for you to rule on ([below](#latent-and-thinkup)) |
+| 🔍 REFINEMENT | Picking what goes into the next cycle, one for each band, on [its own page](#refinement) (admins only) |
 
 Each opens a list, newest first: the cycle (*Revolution 1, Cycle 3* and its dates), its HEADING (FORWARD or HORIZON)
 with what it covered beneath, and when it was held. A row shows **NEW** until you open it. The marks are yours alone and
@@ -23,11 +24,14 @@ follow you to any device.
 **NEW FOR YOU**, under THE DASHBOARD's title, says what is new since you last looked: each phrase opens that list, or
 the one new thing straight away.
 
-## FRM REFINEMENT
+## REFINEMENT
 
-Before each cycle the ops lane proposes where every waiting ticket goes, and an admin picks, at `/refinement`: **THIS
-CYCLE**, **REVOLUTION** (the cycles after it) or **LATER**, and which lane does it. Each pick is saved as it is made. A row
+Before each cycle the ops channel proposes where every waiting ticket goes, and an admin picks, at `/refinement`: **THIS
+CYCLE**, **REVOLUTION** (the cycles after it) or **LATER**, and which channel does it. Each pick is saved as it is made. A row
 left alone keeps the proposal, so there is no need to touch them all, and **I'M DONE** only says that you are.
+
+**Each band has its own**: ENGINEERING REFINEMENT, DESIGN REFINEMENT, and any band that gains a Field with a channel. Each is a
+tab with its own counts and its own I'M DONE. A cycle proposed before bands had their own is one whole, FRM REFINEMENT.
 
 On the cycle's Monday, from 8:00, the picks go into PRAXIS. After that the page shows them and takes no more: move a ticket
 on its own page. An older cycle's proposal can still be read from the menu at the top.
@@ -37,7 +41,7 @@ on its own page. An older cycle's proposal can still be read from the menu at th
 Each Field meets every working day. Pick the Field, then the day: WEEK is the cycle's week, from 1, and DAY the day of
 the week, from 0 for Sunday, in that day's colour. The SyncUp plays round the table, clockwise from the Field's Resolution
 Conductor: each daemon says, in its own voice, what it is working on, what it finished since the last working day and what
-blocks it, with the words beneath. A lane with nothing to say passes.
+blocks it, with the words beneath. A channel with nothing to say passes.
 
 Daemons raise hands too, at the moment that touched them: to unblock someone, to thank them, or because their own work is
 alike. Each exchange runs up to three rounds; one not settled is **PARKED** and carried on afterwards. **RAISE HAND** is
@@ -76,15 +80,15 @@ opener is ready, and END CALL keeps what you carry home.
 
 ## AD-HOC MEETINGS
 
-Anyone signed in can call one: a topic, the ticket it is about, who is invited (a Field brings its four lanes) and
+Anyone signed in can call one: a topic, the ticket it is about, who is invited (a Field brings its four channels) and
 your question. The daemons get ready in a few minutes, and it plays as a SyncUp does, with only the invited: the
-ticket's lane first, each saying what it is working on, what it finished this past week and what blocks it. Your
+ticket's channel first, each saying what it is working on, what it finished this past week and what blocks it. Your
 question is the first hand, answered by the daemon it is put to, and RAISE HAND works as in a SyncUp.
 
-## LATENT, and THE OFFERINGS
+## LATENT, and 💡THINKUP
 
 Once or twice a year a cycle is the daemons' own: a **LATENT** cycle, between two Revolutions. In every list it is a row
-like any other, its HEADING **LATENT**. **THE OFFERINGS**, the last item under CEREMONIES, lists each LATENT cycle's
+like any other, its HEADING **LATENT**. **💡THINKUP** (called THE OFFERINGS until December 2026), the last item under CEREMONIES, lists each LATENT cycle's
 offerings: what the daemons bring of their own, for you to rule on. The foot of the menu says how many are in credit and
 when the next falls (March and September, unless one is called sooner). On **THE DIALS**, an admin may **CALL THE NEXT
 CYCLE LATENT** at any time: it spends a credit and takes the next planned one off.

@@ -1,0 +1,96 @@
+# THE ALMANAC, and GOALS & CAMPAIGN INITIATIVES
+
+*Every word here is DRAFT (T-880, T-890, E-134).*
+
+**THE ALMANAC is the game's main screen** (`/almanac`): the year, and what the MANIFOLD is building in it. When you sign in as
+an admin, the site opens here. Anyone signed in can read it. Only you change it. (`/goals` still leads here.)
+
+Its banner is THE DASHBOARD's. The four squares at the top left open the landing page (`/home`), and the calendar at the
+top left of that page brings you back. Only an admin sees the calendar.
+
+## The ladder
+
+| Here | Elsewhere | Holds |
+|---|---|---|
+| **Campaign Initiative** | epic | Quests |
+| **Quest** | project | Challenges |
+| **Challenge** | ticket, issue | the work |
+
+**The four PRAXIS projects are Quests already**, each holding every ticket of its own. A smaller Quest is made with [+] on
+the QUESTS tab and can take tickets from any project. Each thing is assigned from either end:
+
+- **A Quest's Campaign**: from the Campaign's screen (add one you have, or make one), or from the Quest's own.
+- **A Challenge's Quest**: from the Quest's screen (ADD EXISTING CHALLENGES, or A NEW CHALLENGE), or from the Challenge's own,
+  here or on THE DASHBOARD.
+
+A ticket is in the Quest it names, else in its project's. Put into a Quest that has a Campaign, it serves that Campaign.
+
+## The year
+
+The year is a window of four panes, one for each **Quarterly-Harvest** (quarter). Each pane holds its two **Revolutions**,
+and each Revolution its three cycles, so the year shows eight. They are the real ones, with their dates: a Revolution sits
+in the half of the quarter where its middle falls. A **LATENT** cycle is marked ✦ where it falls.
+
+The months are coloured in one scale through the year: January red, February red into orange, March orange, April orange
+into yellow, May yellow, June green, July green into blue, August blue, September blue into indigo, October indigo,
+November indigo into purple, December purple. A dotted path runs from Revolution to Revolution. ‹ and › change the year.
+
+### What is marked on it
+
+Every Challenge with a cycle, or in a Revolution's backlog, is counted on the map: done/all. Click a count for the list.
+**+n planned**, dashed, is what REFINEMENT has chosen and PRAXIS does not have yet; only you see it.
+
+### Placing work
+
+Drag from the list beside the year, or choose from a thing's own screen:
+
+| Drag | Onto | It becomes |
+|---|---|---|
+| a Campaign | a Revolution (a small one, a cycle) | placed there |
+| a Quest | a Revolution | placed there |
+| a Challenge | a cycle | in that cycle's **Cycle Backlog** |
+| a Challenge | a Revolution, outside its cycles | in its **Revolution Backlog** |
+
+Drag it back to the list to take it off; a Challenge asks first, then goes to the Backlog. **The cycle running now asks
+first**: CYCLE BACKLOG, or READY NOW, which hands it to its channel at once (it needs one). Work in hand keeps its status.
+
+Placing a Challenge changes the real ticket. If REFINEMENT still has it open, your pick there changes with it.
+
+## GOALS & CAMPAIGN INITIATIVES
+
+Beside the year, in three tabs: CAMPAIGNS, QUESTS and CHALLENGES. A **Campaign** (initiative) is the largest piece of work: why the MANIFOLD is moving. **Its goal** is what
+is true when it is done. [+] adds one: a title, its goal, a **term** (SHORT, MEDIUM or LONG) and a **size**:
+
+| Size | Means | On the year it covers |
+|---|---|---|
+| ◆ **LARGE** | more than a Revolution | a whole Quarterly-Harvest (3 cycles of work in each of its Revolutions) |
+| ● **MEDIUM** | about a Revolution | one Revolution (3 cycles of work) |
+| ▪ **SMALL** | less than a Revolution | one cycle (1) |
+
+Seven open at most, in your order (↑ ↓). A Campaign not yet placed is **in superposition**: it shimmers in the list until
+you set it. **Drag it onto the year** to set it, onto a cycle for a small one. Drag it back to the list to take it off.
+Its detail has PLACE IT too.
+
+**How much fits.** The machines connected decide how many channels can run, so how much a Revolution can hold: 3 cycles of
+work for each machine, and half as much again at most, since sizes are estimates. A Revolution past the first is
+marked; past the second is refused.
+
+## What a Campaign shows
+
+The Challenges (tickets) of its Quests serve it, and so does any that names it in its **Goal** field (PRAXIS's field 103,
+beside Band and Field; a ticket's own Goal comes before its Quest's). From them: how many are done, how many at work, **TEMPO** (throughput: closed a week, over two weeks) and **ACCELERANDO**
+(acceleration: this week against last; **RITARDANDO** when it slows), and the daemon of each channel holding an open one.
+Click a Campaign for all of it.
+
+## For a channel
+
+```sh
+python3 tools/tickets.py goals --lane game                    # the Campaigns and their progress
+python3 tools/tickets.py goal T-581 G-2 --lane game          # T-581 serves G-2 (none takes it away)
+python3 tools/tickets.py new --lane game --project daemons --title "..." --from "..." --goal G-2
+```
+
+## Coming
+
+The four backlogs on REFINEMENT (E-135), Waysteps (sub-tickets) and links between tickets (T-897), the org chart of who is building a Campaign
+(E-131), YOURS and SHARED in the d-Suite (E-132), and a daemon's own metrics (E-133).

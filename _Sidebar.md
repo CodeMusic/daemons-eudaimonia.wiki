@@ -3,6 +3,7 @@
 - [HELP](HELP) -- search everything
 - [Words](Words)
 
+- [THE ALMANAC](THE-ALMANAC)
 - [THE DASHBOARD](The-dashboard)
 - [THE d-SUITE](THE-d-SUITE)
 - [MANIFOLD WORKSPACE](MANIFOLD-WORKSPACE)
