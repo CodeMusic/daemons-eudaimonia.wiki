@@ -9,10 +9,10 @@ to go back up to that level.
 **SAVE** keeps a page. If you changed something and leave without it, the window asks first. Adding and removing happen at
 once, and anything that can't be undone asks before it does it.
 
-## FARMERY
+## THE FARM
 
-- **The farm**: its name, what it is for, where it is, and since when. The name reads with MANIFOLD after it, so Farmery is
-  THE FARMERY MANIFOLD at the top of the window.
+- **The farm**: its name, what it is for, where it is, and since when. The name reads with MANIFOLD after it, so Orchard is
+  THE ORCHARD MANIFOLD at the top of the window. Until it has one, the window says YOUR COMPANY.
 - **Its colours**: the accent, the colour for good and the colour for trouble. The whole site takes them, for everyone. You see
   them as you choose, and only SAVE keeps them. One that would be hard to read is refused. **AS THEY WERE** brings back the
   site's own.
@@ -41,8 +41,8 @@ The company's sectors, each with its Fields inside, and each Field with its chan
 - **CHANGE** gives a band or a Field another symbol or name, or says what it is for. A Field can move to another band.
 - **REMOVE** takes away an empty one, after asking. One at work says what it holds, and what to move first.
 - **WAITING HERE** lists the tickets waiting at that level, with where each may go next.
-- **PLAN IT** keeps a place for a new channel, then opens its page so you can say the rest. It works once it has a PRAXIS
-  user and key.
+- **PLAN IT** keeps a place for a new channel, then opens its page so you can say the rest, its daemon too. It works once
+  it has a PRAXIS user and key.
 
 ### A channel's page
 
@@ -79,12 +79,18 @@ it empty.
   stays yours. While a band has none, you are its Navigator.
 - **A Conductor** gives out its Field's tickets and signs its work. With several, any of them does, and the channels are
   shared out between them for 1:1s.
-- A daemon with **no channel** can hold a place too, but it has nothing to write from, so what it would write stays yours.
+- **A Conductor or a Navigator is an engineer too**, so it always works from a channel of its own. The daemons of the Field's
+  own channels (or the band's) come first in the picker. Choose a daemon with no channel and the picker asks you to name the
+  channel it will work in; it is planned there with it. While that channel is only planned it has no key, so what it would
+  write stays yours.
 
 ### Choosing a daemon
 
-The same picker opens wherever a daemon has a place: press its picture on a Field's page, or **CHANGE THE DAEMON** on a channel's.
-Find one by name, by type, or by the edition it comes from.
+The same picker opens wherever a daemon has a place: press its picture on a Field's page, or **CHOOSE A DAEMON** or **CHANGE
+THE DAEMON** on a channel's, planned or not. Find one by name, by type, or by the edition it comes from.
+
+- **A greyed daemon is already placed**: in another channel, or holding another place. Rest the pointer on it to see where.
+  A daemon works in one channel and holds one place at most; ACCOUNTS and HR's Cadence Conductor grey the same ones.
 
 - **TEMP** means it is only standing in and someone will be promoted, so it is not a hire. It works and its work is recorded,
   but it has no pay for the role, no days off, no reviews and no nickname. It ends when another daemon takes the place, or
@@ -143,4 +149,7 @@ The gears beside **Worked by** on a channel's page open the same list over it, a
 ## REPORTING
 
 Who each daemon answers to and meets for its 1:1: channels to their Conductor and Conductors to the Navigator, or everyone to
-the Navigator. Under the choice, who reports to whom as it stands.
+the Navigator. Under the choice, **AS IT STANDS**: a section for each band, headed by its Navigator, and in it one for each
+Field, headed by its Conductor. Each line runs from one sprite to another: a daemon, or a role with its daemon in brackets,
+then who it reports to, written the same way. A band with no Navigator has you. Press a line to see every 1:1 those two have
+had, and open one on THE DASHBOARD.
